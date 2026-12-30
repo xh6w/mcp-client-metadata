@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/xh6w/mcp-client-metadata@main/gamegene-cdn.json",
+  "client_name": "T3 Code (GameGene MCP)",
+  "redirect_uris": [
+    "http://localhost:3347/oauth/callback",
+    "http://127.0.0.1:3347/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
